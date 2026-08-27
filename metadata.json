@@ -1,0 +1,8 @@
+{
+  "name": "Raas Rhythm - Bhajan Jamming Registration",
+  "description": "Premium event registration landing page for Raas Rhythm Bhajan Jamming presented by Felix Plaza featuring Team Rahasya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

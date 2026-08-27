@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" width="100%" height="100%">
+  <defs>
+    <!-- Rich Metallic Gold Gradients -->
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCEBA6"/>
+      <stop offset="25%" stop-color="#E5C158"/>
+      <stop offset="50%" stop-color="#C89D34"/>
+      <stop offset="75%" stop-color="#E5C158"/>
+      <stop offset="100%" stop-color="#B88A22"/>
+    </linearGradient>
+
+    <linearGradient id="brightGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3C4"/>
+      <stop offset="50%" stop-color="#ECC65E"/>
+      <stop offset="100%" stop-color="#C89726"/>
+    </linearGradient>
+
+    <linearGradient id="peacockEye" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="40%" stop-color="#0284C7"/>
+      <stop offset="80%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <radialGradient id="emeraldBadgeBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2D6346"/>
+      <stop offset="55%" stop-color="#1E4732"/>
+      <stop offset="100%" stop-color="#102B1D"/>
+    </radialGradient>
+
+    <filter id="badgeShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+
+    <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <!-- Jaali Pattern inside Cartouche -->
+    <pattern id="innerJaali" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="18" r="14" fill="none" stroke="#D6AD4B" stroke-width="0.5" stroke-opacity="0.15"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#D6AD4B" stroke-width="0.5" stroke-opacity="0.15"/>
+      <circle cx="36" cy="0" r="14" fill="none" stroke="#D6AD4B" stroke-width="0.5" stroke-opacity="0.15"/>
+      <circle cx="0" cy="36" r="14" fill="none" stroke="#D6AD4B" stroke-width="0.5" stroke-opacity="0.15"/>
+      <circle cx="36" cy="36" r="14" fill="none" stroke="#D6AD4B" stroke-width="0.5" stroke-opacity="0.15"/>
+      <path d="M18 4 L32 18 L18 32 L4 18 Z" fill="none" stroke="#D6AD4B" stroke-width="0.4" stroke-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <g filter="url(#badgeShadow)" transform="translate(0, 0)">
+    <!-- Cartouche Outer Shape Path Definition -->
+    <!-- Ornate scalloped 8-lobe Indian Temple Architectural Frame -->
+    <path id="badgeOutline" d="
+      M 350 25
+      C 370 25 390 42 405 52
+      C 422 62 445 68 465 68
+      C 485 68 495 85 500 102
+      C 506 122 522 142 538 155
+      C 555 170 575 190 590 215
+      C 605 238 610 262 590 285
+      C 575 310 555 330 538 345
+      C 522 358 506 378 500 398
+      C 495 415 485 432 465 432
+      C 445 432 422 438 405 448
+      C 390 458 370 475 350 475
+      C 330 475 310 458 295 448
+      C 278 438 255 432 235 432
+      C 215 432 205 415 200 398
+      C 194 378 178 358 162 345
+      C 145 330 125 310 110 285
+      C 90 262 95 238 110 215
+      C 125 190 145 170 162 155
+      C 178 142 194 122 200 102
+      C 205 85 215 68 235 68
+      C 255 68 278 62 295 52
+      C 310 42 330 25 350 25 Z"
+      fill="url(#emeraldBadgeBg)"
+      stroke="url(#goldRim)"
+      stroke-width="5"
+    />
+
+    <!-- Inner Secondary Gold Trim Line -->
+    <path d="
+      M 350 38
+      C 368 38 385 53 398 62
+      C 413 71 435 77 453 77
+      C 470 77 479 91 484 106
+      C 489 124 504 142 518 154
+      C 533 167 551 185 565 208
+      C 578 228 578 272 565 292
+      C 551 315 533 333 518 346
+      C 504 358 489 376 484 394
+      C 479 409 470 423 453 423
+      C 435 423 413 429 398 438
+      C 385 447 368 462 350 462
+      C 332 462 315 447 302 438
+      C 287 429 265 423 247 423
+      C 230 423 221 409 216 394
+      C 211 376 196 358 182 346
+      C 167 333 149 315 135 292
+      C 122 272 122 228 135 208
+      C 149 185 167 167 182 154
+      C 196 142 211 124 216 106
+      C 221 91 230 77 247 77
+      C 265 77 287 71 302 62
+      C 315 53 332 38 350 38 Z"
+      fill="url(#innerJaali)"
+      stroke="url(#brightGold)"
+      stroke-width="1.75"
+      stroke-opacity="0.8"
+    />
+
+    <!-- Subtle Deep Inner Frame Ring -->
+    <path d="
+      M 350 48
+      C 365 48 380 61 392 69
+      C 405 77 425 83 440 83
+      C 455 83 462 95 466 108
+      C 470 123 483 138 495 148
+      C 508 159 524 175 536 195
+      C 548 215 548 285 536 305
+      C 524 325 508 341 495 352
+      C 483 362 470 377 466 392
+      C 462 405 455 417 440 417
+      C 425 417 405 423 392 431
+      C 380 439 365 452 350 452
+      C 335 452 320 439 308 431
+      C 295 423 275 417 260 417
+      C 245 417 238 405 234 392
+      C 230 377 217 362 205 352
+      C 192 341 176 325 164 305
+      C 152 285 152 215 164 195
+      C 176 175 192 159 205 148
+      C 217 138 230 123 234 108
+      C 238 95 245 83 260 83
+      C 275 83 295 77 308 69
+      C 320 61 335 48 350 48 Z"
+      fill="none"
+      stroke="#D6AD4B"
+      stroke-width="0.85"
+      stroke-opacity="0.4"
+    />
+
+    <!-- ==================== TOP ORNAMENT ==================== -->
+    <g transform="translate(350, 78)" text-anchor="middle">
+      <!-- Top Lotus Petals -->
+      <path d="M0 -18 C-4 -6 -9 -2 0 10 C9 -2 4 -6 0 -18 Z" fill="url(#brightGold)"/>
+      <path d="M-5 -14 C-14 -6 -18 2 -6 8 C-1 4 -3 -8 -5 -14 Z" fill="url(#goldRim)"/>
+      <path d="M5 -14 C14 -6 18 2 6 8 C1 4 3 -8 5 -14 Z" fill="url(#goldRim)"/>
+      <path d="M-10 -7 C-22 -1 -24 9 -12 11 C-7 8 -7 0 -10 -7 Z" fill="url(#goldRim)" opacity="0.9"/>
+      <path d="M10 -7 C22 -1 24 9 12 11 C7 8 7 0 10 -7 Z" fill="url(#goldRim)" opacity="0.9"/>
+      <circle cx="0" cy="11" r="2.5" fill="#FFF3C4"/>
+      <!-- Top Horizontal Flank Filigree Lines -->
+      <path d="M-85 14 L-15 14 M15 14 L85 14" stroke="url(#brightGold)" stroke-width="1.2" stroke-linecap="round"/>
+      <polygon points="0,17 -3,21 0,25 3,21" fill="url(#brightGold)"/>
+    </g>
+
+    <!-- ==================== MAIN EMBLEM CENTER ==================== -->
+
+    <!-- Devanagari "रास" & Mor Pankh Wing -->
+    <g transform="translate(30, 5)">
+      <!-- Peacock Feather (Mor Pankh) Behind & Intertwined with 'स' -->
+      <g transform="translate(370, 140)">
+        <!-- Feather Quill Main Stem -->
+        <path d="M-15 105 C20 70 60 20 85 -25 C92 -38 100 -45 106 -50" fill="none" stroke="url(#brightGold)" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- Outer Plume Filaments Gold Glow -->
+        <g stroke="url(#goldRim)" stroke-width="1.6" fill="none" stroke-linecap="round" opacity="0.9">
+          <!-- Top Sprays -->
+          <path d="M98 -40 C115 -60 135 -65 145 -55 C140 -40 120 -30 95 -25"/>
+          <path d="M90 -25 C120 -40 148 -40 155 -25 C145 -10 120 -8 85 -10"/>
+          <path d="M80 -5 C115 -12 150 -5 152 15 C138 22 110 15 75 8"/>
+          <path d="M70 15 C105 15 140 28 138 50 C122 55 95 42 60 28"/>
+          <path d="M55 35 C85 42 120 60 115 80 C98 85 75 70 45 48"/>
+          <path d="M40 55 C65 70 95 95 85 112 C70 115 50 95 30 70"/>
+
+          <!-- Bottom / Inner Filaments -->
+          <path d="M85 -30 C70 -50 55 -55 50 -45 C55 -35 70 -30 80 -25"/>
+          <path d="M75 -15 C55 -30 35 -30 30 -20 C38 -10 58 -8 70 -10"/>
+          <path d="M65 5 C45 0 25 5 22 18 C32 22 50 18 60 10"/>
+          <path d="M50 22 C30 25 15 35 15 48 C28 50 42 40 48 30"/>
+        </g>
+
+        <!-- Peacock Eye Outer Gold Rim -->
+        <ellipse cx="98" cy="-5" rx="30" ry="24" transform="rotate(-22 98 -5)" fill="url(#brightGold)" stroke="#B88A22" stroke-width="2"/>
+        
+        <!-- Turquoise & Deep Cobalt Sapphire Inner Eye -->
+        <ellipse cx="98" cy="-5" rx="22" ry="17" transform="rotate(-22 98 -5)" fill="url(#peacockEye)"/>
+
+        <!-- Center Golden Nucleus / Sun -->
+        <ellipse cx="98" cy="-5" rx="11" ry="8" transform="rotate(-22 98 -5)" fill="#FFD700" stroke="#FFF" stroke-width="0.8"/>
+        <ellipse cx="96" cy="-6" rx="5" ry="3.5" transform="rotate(-22 98 -5)" fill="#1E3A8A"/>
+
+        <!-- Delicate Swirling Tendril Curls at Top Feather -->
+        <path d="M95 -42 C92 -65 110 -75 118 -68 C125 -60 115 -50 106 -48" fill="none" stroke="url(#brightGold)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M85 -30 C75 -50 90 -62 98 -55 C105 -48 95 -40 88 -38" fill="none" stroke="url(#brightGold)" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Devanagari Text "रास" Sculpted Vector Form -->
+      <g>
+        <!-- Drop Shadow / 3D Deep Gold Extrusion -->
+        <g fill="#102B1D" opacity="0.9" transform="translate(3, 4)">
+          <!-- Top Shirorekha Bar (Shadow) -->
+          <rect x="150" y="148" width="185" height="14" rx="2"/>
+          
+          <!-- Letter 'रा' (Raa) Shadow -->
+          <path d="M 175 162 L 175 190 C 175 210 190 220 205 220 C 220 220 230 208 230 190 C 230 172 218 162 200 162 L 175 162 Z M 205 220 L 165 295 L 188 295 L 222 232 C 235 235 245 225 248 210 L 248 162"/>
+          <rect x="250" y="162" width="16" height="135" rx="1"/>
+
+          <!-- Letter 'स' (Sa) Shadow -->
+          <path d="M 285 162 L 285 190 C 285 208 296 218 310 218 C 322 218 332 208 332 192 C 332 175 322 165 305 165 L 285 165 Z M 310 218 L 275 295 L 296 295 L 325 232 M 315 225 L 345 225 M 345 162 L 345 295 L 360 295 L 360 162 Z"/>
+        </g>
+
+        <!-- Main Cream / Ivory Lettering with Gold Inner Shading -->
+        <!-- Shirorekha (Top Horizontal Headline) -->
+        <path d="M 152 148 L 365 148 L 365 161 L 152 161 Z" fill="#FFFDF5" stroke="url(#goldRim)" stroke-width="1.5"/>
+
+        <!-- 'रा' (Raa) -->
+        <!-- Upper Arch Loop of R -->
+        <path d="M 172 161 L 172 188 C 172 206 185 216 200 216 C 215 216 226 205 226 188 C 226 172 215 161 198 161 L 172 161 Z" fill="#FFFDF5" stroke="url(#goldRim)" stroke-width="1.2"/>
+        <path d="M 188 174 L 198 174 C 205 174 210 179 210 188 C 210 196 205 202 198 202 C 190 202 188 196 188 188 Z" fill="#204A34"/>
+        <!-- Slanted Leg of R curving elegantly -->
+        <path d="M 198 216 C 185 235 170 265 158 298 C 168 298 178 298 188 298 C 198 270 212 242 222 225 C 214 223 205 220 198 216 Z" fill="#FFFDF5" stroke="url(#goldRim)" stroke-width="1.2"/>
+        <!-- Aa ki Matra (Vertical Pillar) -->
+        <path d="M 238 161 L 253 161 L 253 298 L 238 298 Z" fill="#FFFDF5" stroke="url(#goldRim)" stroke-width="1.2"/>
+
+        <!-- 'स' (Sa) -->
+        <!-- Loop & Upper Part of Sa -->
+        <path d="M 270 161 L 270 188 C 270 206 282 216 296 216 C 308 216 318 206 318 190 C 318 172 308 161 292 161 L 270 161 Z" fill="#FFFDF5" stroke="url(#goldRim)" stroke-width="1.2"/>
+        <path d="M 284 174 L 293 174 C 299 174 304 179 304 188 C 304 196 299 202 293 202 C 286 202 284 196 284 188 Z" fill="#204A34"/>
+        <!-- Slanted Leg of Sa -->
+        <path d="M 295 216 C 284 235 272 265 262 298 C 271 298 280 298 290 298 C 298 270 310 242 318 225 Z" fill="#FFFDF5" stroke="url(#goldRim)" stroke-width="1.2"/>
+        <!-- Middle Cross Bar of Sa -->
+        <path d="M 306 226 L 338 226 L 338 238 L 306 238 Z" fill="#FFFDF5" stroke="url(#goldRim)" stroke-width="1"/>
+        <!-- Vertical Pillar of Sa -->
+        <path d="M 334 161 L 349 161 L 349 298 L 334 298 Z" fill="#FFFDF5" stroke="url(#goldRim)" stroke-width="1.2"/>
+      </g>
+    </g>
+
+    <!-- ==================== "Rhythm" WORDMARK ==================== -->
+    <g transform="translate(350, 355)" text-anchor="middle">
+      <!-- 3D Shadow -->
+      <text x="2" y="3" font-family="'Cormorant Garamond', 'Cinzel', Georgia, serif" font-size="82" font-weight="700" letter-spacing="0.04em" fill="#0D2417" opacity="0.95">
+        Rhythm
+      </text>
+      <!-- Main Ivory / Cream Body with Golden Stroke -->
+      <text x="0" y="0" font-family="'Cormorant Garamond', 'Cinzel', Georgia, serif" font-size="82" font-weight="700" letter-spacing="0.04em" fill="#FFFDF2" stroke="url(#goldRim)" stroke-width="1.25">
+        Rhythm
+      </text>
+    </g>
+
+    <!-- ==================== BOTTOM ORNAMENT ==================== -->
+    <g transform="translate(350, 400)" text-anchor="middle">
+      <!-- Horizontal Filigree Accent -->
+      <path d="M-85 -10 L-15 -10 M15 -10 L85 -10" stroke="url(#brightGold)" stroke-width="1.2" stroke-linecap="round"/>
+      <polygon points="0,-13 -3,-9 0,-5 3,-9" fill="url(#brightGold)"/>
+      <!-- Bottom Inverted Lotus Petals -->
+      <path d="M0 16 C-4 5 -9 2 0 -8 C9 2 4 5 0 16 Z" fill="url(#brightGold)"/>
+      <path d="M-5 12 C-14 5 -18 -2 -6 -7 C-1 -3 -3 7 -5 12 Z" fill="url(#goldRim)"/>
+      <path d="M5 12 C14 5 18 -2 6 -7 C1 -3 3 7 5 12 Z" fill="url(#goldRim)"/>
+      <path d="M-10 6 C-22 1 -24 -8 -12 -10 C-7 -7 -7 0 -10 6 Z" fill="url(#goldRim)" opacity="0.9"/>
+      <path d="M10 6 C22 1 24 -8 12 -10 C7 -7 7 0 10 6 Z" fill="url(#goldRim)" opacity="0.9"/>
+      <circle cx="0" cy="-9" r="2.5" fill="#FFF3C4"/>
+    </g>
+  </g>
+</svg>
